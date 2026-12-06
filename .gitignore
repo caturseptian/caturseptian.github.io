@@ -1,3 +1,7 @@
 
 # Wrangler local state
 .wrangler
+
+# Berkas IDE dan cache thumbnail Windows, bukan bagian situs
+.idea/
+photothumb.db
